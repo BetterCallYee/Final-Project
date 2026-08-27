@@ -1,0 +1,30 @@
+{
+  "project": "parking_db",
+  "target": "Laravel migration (in-place)",
+  "created": "2026-08-27T16:35:00+07:00",
+  "completed_at": "2026-08-27T16:45:00+07:00",
+  "summary": "100% complete. Laravel 13 app running via php artisan serve on http://127.0.0.1:8000. DB-backed pages need MySQL at 127.0.0.1:3306 (import db/schema.sql + db/seed.sql).",
+  "tasks": [
+    { "id": "scaffold", "label": "Merge fresh Laravel scaffold in-place", "status": "completed" },
+    { "id": "env", "label": "Configure .env (MySQL creds, session, app name)", "status": "completed" },
+    { "id": "helpers", "label": "Create app/Support/helpers.php (h, db, auth, pricing, kpi) + composer autoload", "status": "completed" },
+    { "id": "layout", "label": "Create resources/views/layouts/app.blade.php from _header/_footer", "status": "completed" },
+    { "id": "view-home", "label": "Convert public/index.php -> resources/views/home.blade.php", "status": "completed" },
+    { "id": "view-login", "label": "Convert public/login.php -> resources/views/login.blade.php", "status": "completed" },
+    { "id": "view-register", "label": "Convert public/register.php -> resources/views/register.blade.php", "status": "completed" },
+    { "id": "view-lots", "label": "Convert public/lots.php -> resources/views/lots.blade.php", "status": "completed" },
+    { "id": "view-reserve", "label": "Convert public/reserve.php -> resources/views/reserve.blade.php", "status": "completed" },
+    { "id": "view-ticket", "label": "Convert public/ticket.php -> resources/views/ticket.blade.php", "status": "completed" },
+    { "id": "view-payments", "label": "Convert public/payments.php -> resources/views/payments.blade.php", "status": "completed" },
+    { "id": "view-history", "label": "Convert public/history.php -> resources/views/history.blade.php", "status": "completed" },
+    { "id": "view-admin", "label": "Convert public/admin/index.php -> resources/views/admin/dashboard.blade.php", "status": "completed" },
+    { "id": "view-contact", "label": "Convert public/contme.html -> resources/views/contact.blade.php", "status": "completed" },
+    { "id": "assets", "label": "Move CSS/JS into public/css, public/js, public/images + asset() paths", "status": "completed" },
+    { "id": "routes-web", "label": "Define all routes in routes/web.php", "status": "completed" },
+    { "id": "routes-api", "label": "API routes (quote, spots, cancel) + bootstrap/app.php api routing", "status": "completed" },
+    { "id": "controllers", "label": "Create controllers (Auth, Reservation, Admin, Api)", "status": "completed" },
+    { "id": "js-fixes", "label": "Fix JS fetch URLs + app.js null-guards", "status": "completed" },
+    { "id": "verify", "label": "Audit: php -l, route:list, view:cache", "status": "completed" },
+    { "id": "serve", "label": "Run php artisan serve + report URL", "status": "completed" }
+  ]
+}
